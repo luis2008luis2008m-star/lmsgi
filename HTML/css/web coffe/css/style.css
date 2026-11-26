@@ -1,0 +1,144 @@
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #3b121b;
+    color: white;
+    font-family: monospace;
+    min-height: 100vh;
+}
+
+/* Barra de navegación */
+.navbar {
+    width: 100%;
+    max-width: 970px;
+    margin: 0 auto;
+    padding: 20px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 22px;
+    color: white;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+
+/* Sección principal */
+body {
+    position: relative;
+}
+
+body > h1,
+body > h2,
+body > p,
+body > button {
+    position: relative;
+    left: calc(50% - 485px);
+}
+
+/* Título */
+body > h1 {
+    color: #ff9800;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 24px;
+
+    margin-top: 170px;
+    width: 400px;
+}
+
+/* Subtítulo */
+body > h2 {
+    font-size: 20px;
+    width: 350px;
+    line-height: 1.2;
+
+    margin-top: 10px;
+}
+
+/* Descripción */
+body > p {
+    font-size: 12px;
+    width: 300px;
+    line-height: 1.5;
+
+    margin-top: 18px;
+}
+
+/* Botones */
+body > button {
+    position: relative;
+    left: calc(50% - 485px);
+
+    margin-top: 22px;
+    margin-right: 10px;
+
+    background-color: #ff9800;
+    color: #3b121b;
+
+    border: none;
+    border-radius: 25px;
+
+    padding: 13px 25px;
+    font-family: monospace;
+    font-size: 11px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body > button:hover {
+    background-color: white;
+    color: #3b121b;
+}
+
+/* Imagen decorativa */
+body::after {
+    content: "";
+    position: absolute;
+
+    top: 130px;
+    left: calc(50% + 80px);
+
+    width: 400px;
+    height: 350px;
+
+    background-image: url("coffee.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+body::after {
+    content: "";
+    position: absolute;
+
+    top: 130px;
+    left: calc(50% + 80px);
+
+    width: 400px;
+    height: 350px;
+
+    background-image: url("C:\\Users\\usuariom\\Downloads\\LNSGI\\Repositorios\\lmsgi\\HTML\\css\\web coffe\\img\\coffee-hero-section.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
