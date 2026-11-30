@@ -1,0 +1,205 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: "Courier New", monospace;
+}
+
+/* SECCIÓN ABOUT US */
+.about-us {
+    width: 86.7%;
+    height: 486px;
+    background-color: #faf4f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    padding-left: 10%;
+}
+
+/* IMAGEN DE LA IZQUIERDA */
+.imagen {
+    width: 305px;
+    height: 305px;
+    flex-shrink: 0;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+/* TEXTO DE LA DERECHA */
+.texto {
+    width: 580px;
+    margin-left: 60px;
+    text-align: center;
+}
+
+/* TÍTULO ABOUT US */
+.texto h1 {
+    font-family: "Courier New", monospace;
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+
+    margin-bottom: 39px;
+}
+
+/* PÁRRAFO */
+.texto p {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 23px;
+    color: #333333;
+
+    text-align: center;
+}
+
+/* TÍTULO INFERIOR */
+.titulo-inferior {
+    margin-top: 65px;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    color: black;
+}
+
+/* ADAPTACIÓN PARA MÓVILES */
+@media screen and (max-width: 900px) {
+
+    .about-us {
+        width: 100%;
+        height: auto;
+        min-height: 486px;
+
+        flex-direction: column;
+        padding: 50px 20px;
+        gap: 35px;
+    }
+
+    .imagen {
+        width: 250px;
+        height: 250px;
+    }
+
+    .texto {
+        width: 100%;
+        max-width: 580px;
+        margin-left: 0;
+    }
+
+    .texto h1 {
+        margin-bottom: 25px;
+    }
+
+    .titulo-inferior {
+        font-size: 28px;
+    }
+}
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: white;
+    font-family: "Courier New", monospace;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* SECCIÓN ABOUT US */
+.about-us {
+    width: 90%;
+    max-width: 1460px;
+    min-height: 486px;
+
+    background-color: #faf4f5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 60px;
+    padding: 50px;
+}
+
+/* IMAGEN */
+.imagen {
+    width: 305px;
+    height: 305px;
+    flex-shrink: 0;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+/* TEXTO */
+.texto {
+    width: 580px;
+    text-align: center;
+}
+
+.texto h1 {
+    font-size: 22px;
+    color: black;
+    margin-bottom: 39px;
+}
+
+.texto p {
+    font-size: 13px;
+    line-height: 23px;
+    color: #333;
+    text-align: center;
+}
+
+/* MÓVILES */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 20px 0;
+    }
+
+    .about-us {
+        width: 95%;
+        flex-direction: column;
+        gap: 35px;
+        padding: 35px 20px;
+    }
+
+    .imagen {
+        width: 230px;
+        height: 230px;
+    }
+
+    .texto {
+        width: 100%;
+    }
+
+    .texto h1 {
+        margin-bottom: 25px;
+    }
+}
+
